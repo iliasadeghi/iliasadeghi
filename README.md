@@ -6,13 +6,13 @@
 
 **Computer Engineer at York University. I design and build full-stack web applications, with a focus on artificial intelligence.**
 
-<a href="https://iliasadeghi.github.io/">
+<a href="https://ilia-sadeghi.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&pause=1200&color=1D4ED8&center=true&vCenter=true&width=560&lines=Computer+Engineer+%40+York+University;Full-stack+web+apps+with+React+%2B+TypeScript;Focused+on+artificial+intelligence" alt="Typing animation: Computer Engineer at York University. Full-stack web apps with React and TypeScript. Focused on artificial intelligence." />
 </a>
 
 <br/>
 
-<a href="https://iliasadeghi.github.io/"><img src="https://img.shields.io/badge/Portfolio-iliasadeghi.github.io-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: iliasadeghi.github.io" /></a>
+<a href="https://ilia-sadeghi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ilia--sadeghi.vercel.app-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: ilia-sadeghi.vercel.app" /></a>
 <a href="mailto:iliasadeghi.ca@gmail.com"><img src="https://img.shields.io/badge/Email-iliasadeghi.ca%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email iliasadeghi.ca@gmail.com" /></a>
 
 </div>
@@ -33,7 +33,7 @@
 | **[StudyHub](https://github.com/iliasadeghi/studyhub)** · [Live](https://studyhub-iota-seven.vercel.app) | A calm, modern organizer for high school students and teachers: tasks, priorities, calendar, class notes and real-time messaging | React, TypeScript, Vite, Supabase |
 | **[PitchIQ](https://github.com/iliasadeghi/pitchiq)** · [Live](https://pitchiq-eta-drab.vercel.app) | A competitive soccer quiz experience with a playable head-to-head duel, leaderboard, ranked divisions and a Weekly Cup | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
 | **[Pocketwise](https://github.com/iliasadeghi/pocketwise-landing)** · [Live](https://pocketwise-landing-rouge.vercel.app) | A responsive landing page for a concept student budgeting app built around one weekly safe-to-spend number | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
-| **[Portfolio](https://github.com/iliasadeghi/iliasadeghi.github.io)** · [Live](https://iliasadeghi.github.io/) | My personal site: projects, skills and education | HTML, CSS, JavaScript |
+| **[Portfolio](https://github.com/iliasadeghi/iliasadeghi.github.io)** · [Live](https://ilia-sadeghi.vercel.app/) | My personal site: projects, skills and education | HTML, CSS, JavaScript |
 
 ## 🧰 Tech stack
 
