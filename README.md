@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | **[StudyHub](https://github.com/iliasadeghi/studyhub)** · [Live](https://studyhub-iota-seven.vercel.app) | A calm, modern organizer for high school students and teachers: tasks, priorities, calendar, class notes and real-time messaging | React, TypeScript, Vite, Supabase |
 | **[PitchIQ](https://github.com/iliasadeghi/pitchiq)** · [Live](https://pitchiq-eta-drab.vercel.app) | A competitive soccer quiz experience with a playable head-to-head duel, leaderboard, ranked divisions and a Weekly Cup | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
-| **[Pocketwise](https://github.com/iliasadeghi/pocketwise-landing)** · [Live](https://iliasadeghi.github.io/pocketwise-landing/) | A responsive landing page for a concept student budgeting app built around one weekly safe-to-spend number | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
+| **[Pocketwise](https://github.com/iliasadeghi/pocketwise-landing)** · [Live](https://pocketwise-landing-rouge.vercel.app) | A responsive landing page for a concept student budgeting app built around one weekly safe-to-spend number | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
 | **[Portfolio](https://github.com/iliasadeghi/iliasadeghi.github.io)** · [Live](https://iliasadeghi.github.io/) | My personal site: projects, skills and education | HTML, CSS, JavaScript |
 
 ## 🧰 Tech stack
